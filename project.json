@@ -1,0 +1,17 @@
+{
+  "number": 151,
+  "name": "crop-irrigation-monitor",
+  "title": "Crop Irrigation Monitor",
+  "niche": "field irrigation scheduling from soil readings",
+  "target_user": "farmers and extension workers",
+  "primary_skill": "Python time series",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "monitor a stream of records and surface threshold changes for field irrigation scheduling from soil readings.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain crop-irrigation addresses field irrigation scheduling from soil readings; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 16,
+  "workflow_index": 1
+}
